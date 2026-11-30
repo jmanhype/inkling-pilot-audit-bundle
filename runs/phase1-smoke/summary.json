@@ -1,0 +1,27 @@
+{
+ "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+ "renderer": "tml_v0",
+ "set": "eval128.jsonl",
+ "temperature": 0.0,
+ "max_tokens": 4096,
+ "zero_shot": true,
+ "n_results": 3,
+ "n_graded": 3,
+ "n_errors": 0,
+ "accuracy": 0.6666666666666666,
+ "per_split": {
+  "int": {
+   "n": 2,
+   "accuracy": 1.0
+  },
+  "frac": {
+   "n": 1,
+   "accuracy": 0.0
+  }
+ },
+ "completion_rate": 1.0,
+ "repetition_rate": 0.0,
+ "wall_s_this_run": 74.51043272018433,
+ "new_this_run": 3,
+ "manifest_grader_sha256": "c8ea522f9c030d96746f1902e9af1c01bc9a7217cd715f426b50405f681bd410"
+}

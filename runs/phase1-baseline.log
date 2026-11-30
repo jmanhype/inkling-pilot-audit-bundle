@@ -1,0 +1,168 @@
+/home/hatch/workspace/inkling-pilot/harness/baseline_eval.py:134: FutureWarning: Using the future as the SamplingClient is deprecated; call .result() on it, or await it, to get the SamplingClient first
+  fut = sampler.sample(
+preflight OK: 128 problems, model thinkingmachines/Inkling-2-Mini:peft:65536:free
+done eval128-0000 (boxed) new=1
+done eval128-0001 (boxed) new=2
+done eval128-0002 (boxed) new=3
+done eval128-0003 (boxed) new=4
+done eval128-0004 (boxed) new=5
+done eval128-0005 (fallback) new=6
+done eval128-0006 (boxed) new=7
+done eval128-0007 (boxed) new=8
+done eval128-0008 (fallback) new=9
+/home/hatch/workspace/inkling-pilot/harness/baseline_eval.py:157: FutureWarning: Using the future as the SamplingClient is deprecated; call .result() on it, or await it, to get the SamplingClient first
+  fut = sampler.sample(
+preflight OK: 128 problems, model thinkingmachines/Inkling-2-Mini:peft:65536:free
+done eval128-0009 (boxed) new=1
+done eval128-0010 (boxed) new=2
+done eval128-0011 (boxed) new=3
+done eval128-0012 (fallback) new=4
+done eval128-0013 (fallback) new=5
+done eval128-0014 (boxed) new=6
+done eval128-0015 (boxed) new=7
+done eval128-0016 (boxed) new=8
+done eval128-0017 (boxed) new=9
+done eval128-0018 (boxed) new=10
+done eval128-0019 (fallback) new=11
+done eval128-0020 (boxed) new=12
+done eval128-0021 (fallback) new=13
+done eval128-0022 (boxed) new=14
+done eval128-0023 (fallback) new=15
+done eval128-0024 (boxed) new=16
+done eval128-0025 (boxed) new=17
+done eval128-0026 (fallback) new=18
+done eval128-0027 (boxed) new=19
+done eval128-0028 (fallback) new=20
+done eval128-0029 (boxed) new=21
+done eval128-0030 (fallback) new=22
+done eval128-0031 (fallback) new=23
+done eval128-0032 (boxed) new=24
+done eval128-0033 (fallback) new=25
+done eval128-0034 (fallback) new=26
+done eval128-0035 (fallback) new=27
+done eval128-0036 (boxed) new=28
+done eval128-0037 (fallback) new=29
+done eval128-0038 (fallback) new=30
+done eval128-0039 (boxed) new=31
+done eval128-0040 (boxed) new=32
+done eval128-0041 (boxed) new=33
+done eval128-0042 (fallback) new=34
+done eval128-0043 (fallback) new=35
+done eval128-0044 (fallback) new=36
+done eval128-0045 (boxed) new=37
+done eval128-0046 (fallback) new=38
+done eval128-0047 (fallback) new=39
+done eval128-0048 (boxed) new=40
+done eval128-0049 (boxed) new=41
+done eval128-0050 (fallback) new=42
+done eval128-0051 (boxed) new=43
+done eval128-0052 (fallback) new=44
+done eval128-0053 (boxed) new=45
+done eval128-0054 (fallback) new=46
+done eval128-0055 (fallback) new=47
+done eval128-0056 (boxed) new=48
+done eval128-0057 (boxed) new=49
+done eval128-0058 (boxed) new=50
+done eval128-0059 (fallback) new=51
+done eval128-0060 (fallback) new=52
+done eval128-0061 (boxed) new=53
+done eval128-0062 (boxed) new=54
+done eval128-0063 (boxed) new=55
+done eval128-0064 (boxed) new=56
+done eval128-0065 (fallback) new=57
+done eval128-0066 (boxed) new=58
+done eval128-0067 (boxed) new=59
+done eval128-0068 (fallback) new=60
+done eval128-0069 (boxed) new=61
+done eval128-0070 (fallback) new=62
+done eval128-0071 (fallback) new=63
+done eval128-0072 (fallback) new=64
+done eval128-0073 (boxed) new=65
+done eval128-0074 (boxed) new=66
+done eval128-0075 (boxed) new=67
+done eval128-0076 (fallback) new=68
+done eval128-0077 (boxed) new=69
+done eval128-0078 (fallback) new=70
+done eval128-0079 (boxed) new=71
+done eval128-0080 (fallback) new=72
+done eval128-0081 (boxed) new=73
+done eval128-0082 (boxed) new=74
+done eval128-0083 (boxed) new=75
+done eval128-0084 (fallback) new=76
+done eval128-0085 (fallback) new=77
+done eval128-0086 (fallback) new=78
+done eval128-0087 (fallback) new=79
+done eval128-0088 (fallback) new=80
+done eval128-0089 (fallback) new=81
+done eval128-0090 (fallback) new=82
+done eval128-0091 (boxed) new=83
+done eval128-0092 (fallback) new=84
+done eval128-0093 (boxed) new=85
+done eval128-0094 (boxed) new=86
+done eval128-0095 (boxed) new=87
+done eval128-0096 (fallback) new=88
+done eval128-0097 (boxed) new=89
+done eval128-0098 (boxed) new=90
+/home/hatch/workspace/inkling-pilot/harness/baseline_eval.py:157: FutureWarning: Using the future as the SamplingClient is deprecated; call .result() on it, or await it, to get the SamplingClient first
+  fut = sampler.sample(
+preflight OK: 128 problems, model thinkingmachines/Inkling-2-Mini:peft:65536:free
+done eval128-0099 (boxed) new=1
+done eval128-0100 (boxed) new=2
+done eval128-0101 (boxed) new=3
+done eval128-0102 (boxed) new=4
+done eval128-0103 (boxed) new=5
+done eval128-0104 (boxed) new=6
+done eval128-0105 (boxed) new=7
+done eval128-0106 (fallback) new=8
+done eval128-0107 (fallback) new=9
+done eval128-0108 (boxed) new=10
+done eval128-0109 (boxed) new=11
+done eval128-0110 (fallback) new=12
+done eval128-0111 (boxed) new=13
+done eval128-0112 (fallback) new=14
+done eval128-0113 (fallback) new=15
+done eval128-0114 (fallback) new=16
+done eval128-0115 (boxed) new=17
+done eval128-0116 (fallback) new=18
+done eval128-0117 (fallback) new=19
+done eval128-0118 (boxed) new=20
+done eval128-0119 (boxed) new=21
+done eval128-0120 (boxed) new=22
+done eval128-0121 (fallback) new=23
+done eval128-0122 (fallback) new=24
+done eval128-0123 (boxed) new=25
+done eval128-0124 (boxed) new=26
+done eval128-0125 (fallback) new=27
+done eval128-0126 (boxed) new=28
+done eval128-0127 (fallback) new=29
+{
+ "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+ "renderer": "tml_v0",
+ "set": "eval128.jsonl",
+ "temperature": 0.0,
+ "max_tokens": 4096,
+ "zero_shot": true,
+ "n_results": 128,
+ "n_graded": 128,
+ "n_errors": 0,
+ "accuracy": 0.328125,
+ "per_split": {
+  "int": {
+   "n": 75,
+   "accuracy": 0.41333333333333333
+  },
+  "frac": {
+   "n": 33,
+   "accuracy": 0.24242424242424243
+  },
+  "other": {
+   "n": 20,
+   "accuracy": 0.15
+  }
+ },
+ "completion_rate": 1.0,
+ "repetition_rate": 0.1953125,
+ "wall_s_this_run": 745.7162761688232,
+ "new_this_run": 29,
+ "manifest_grader_sha256": "c8ea522f9c030d96746f1902e9af1c01bc9a7217cd715f426b50405f681bd410"
+}

@@ -1,0 +1,100 @@
+[18:16:19] run dir /home/hatch/workspace/inkling-pilot/runs/phase25, seed prefix inkling-p25, config {'lora_rank': 32, 'base_lr': 4e-05, 'candidate_scales': [1.0, 0.6], 'group_size': 8, 'groups_per_batch': 64, 'max_steps_per_generation': 20, 'minibatch_datums': 16, 'max_generations': 4, 'patience': 2, 'max_tokens': 4096, 'train_temperature': 1.0, 'gate_temperature': 0.0, 'rep_penalty': 0.5}
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:324: FutureWarning: Using the future as the SamplingClient is deprecated; call .result() on it, or await it, to get the SamplingClient first
+  fut = sampler.sample(prompt=prompt, num_samples=num_samples,
+[01:09:21] run dir /home/hatch/workspace/inkling-pilot/runs/phase25, seed prefix inkling-p25, config {'lora_rank': 32, 'base_lr': 4e-05, 'candidate_scales': [1.0, 0.6], 'group_size': 8, 'groups_per_batch': 64, 'max_steps_per_generation': 20, 'minibatch_datums': 16, 'max_generations': 4, 'patience': 2, 'max_tokens': 4096, 'train_temperature': 1.0, 'gate_temperature': 0.0, 'rep_penalty': 0.5}
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:324: FutureWarning: Using the future as the SamplingClient is deprecated; call .result() on it, or await it, to get the SamplingClient first
+  fut = sampler.sample(prompt=prompt, num_samples=num_samples,
+[02:01:54] gen 1 batch: {'groups_in': 64, 'groups_frontier': 24, 'samples_in': 512, 'samples_used': 192, 'skipped_bad': 0, 'datums': 192}
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:459: FutureWarning: Using the future as the TrainingClient is deprecated; call .result() on it, or await it, to get the TrainingClient first
+  client.forward_backward(chunk,
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:462: FutureWarning: Using the future as the TrainingClient is deprecated; call .result() on it, or await it, to get the TrainingClient first
+  result_with_timeout(client.optim_step(adam), 1200)
+[02:02:41] gen 1 scale 1.0: step 1/12 done
+[02:02:56] gen 1 scale 1.0: step 2/12 done
+[02:03:15] gen 1 scale 1.0: step 3/12 done
+[02:03:33] gen 1 scale 1.0: step 4/12 done
+[02:03:52] gen 1 scale 1.0: step 5/12 done
+[02:04:11] gen 1 scale 1.0: step 6/12 done
+[02:04:33] gen 1 scale 1.0: step 7/12 done
+[02:04:51] gen 1 scale 1.0: step 8/12 done
+[02:05:14] gen 1 scale 1.0: step 9/12 done
+[02:05:30] gen 1 scale 1.0: step 10/12 done
+[02:05:53] gen 1 scale 1.0: step 11/12 done
+[02:06:18] gen 1 scale 1.0: step 12/12 done
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:468: FutureWarning: Using the future as the TrainingClient is deprecated; call .result() on it, or await it, to get the TrainingClient first
+  client.save_state(name="%s-%s" % (SEED_PREFIX, tag)), 1200)
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:470: FutureWarning: Using the future as the TrainingClient is deprecated; call .result() on it, or await it, to get the TrainingClient first
+  client.save_weights_for_sampler(
+[02:06:40] gen 1 scale 1.0: trained, state saved (tinker://73175c66-81f4-519c-b9c3-6ee619169fcc:train:0/weights/inkling-p25-g1s1.0)
+[02:49:36] run dir /home/hatch/workspace/inkling-pilot/runs/phase25, seed prefix inkling-p25, config {'lora_rank': 32, 'base_lr': 4e-05, 'candidate_scales': [1.0, 0.6], 'group_size': 8, 'groups_per_batch': 64, 'max_steps_per_generation': 20, 'minibatch_datums': 16, 'max_generations': 4, 'patience': 2, 'max_tokens': 4096, 'train_temperature': 1.0, 'gate_temperature': 0.0, 'rep_penalty': 0.5}
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:324: FutureWarning: Using the future as the SamplingClient is deprecated; call .result() on it, or await it, to get the SamplingClient first
+  fut = sampler.sample(prompt=prompt, num_samples=num_samples,
+[03:17:22] gate eval g1s1.0: 25/64 correct
+{"generation": 1, "accept": false, "reasons": ["no strict gain: correct -2, completions +0", "guard: split frac dropped 2 (4 -> 2)"], "incumbent": {"correct": 27, "completed": 64, "repetition": 10, "per_split": {"int": 19, "frac": 4, "other": 4}}, "candidate": {"correct": 25, "completed": 64, "repetition": 11, "per_split": {"int": 19, "frac": 2, "other": 4}}, "scale": 1.0, "tag": "g1s1.0"}
+[03:17:23] gen 1 batch: loaded persisted batch ({'groups_in': 64, 'groups_frontier': 24, 'samples_in': 512, 'samples_used': 192, 'skipped_bad': 0, 'datums': 192})
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:459: FutureWarning: Using the future as the TrainingClient is deprecated; call .result() on it, or await it, to get the TrainingClient first
+  client.forward_backward(chunk,
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:462: FutureWarning: Using the future as the TrainingClient is deprecated; call .result() on it, or await it, to get the TrainingClient first
+  result_with_timeout(client.optim_step(adam), 1200)
+[03:18:11] gen 1 scale 0.6: step 1/12 done
+[03:18:35] gen 1 scale 0.6: step 2/12 done
+[03:18:59] gen 1 scale 0.6: step 3/12 done
+[03:19:37] gen 1 scale 0.6: step 4/12 done
+[03:20:04] gen 1 scale 0.6: step 5/12 done
+[03:20:23] gen 1 scale 0.6: step 6/12 done
+[03:20:55] gen 1 scale 0.6: step 7/12 done
+[03:21:18] gen 1 scale 0.6: step 8/12 done
+[03:21:42] gen 1 scale 0.6: step 9/12 done
+[03:22:05] gen 1 scale 0.6: step 10/12 done
+[03:22:38] gen 1 scale 0.6: step 11/12 done
+[03:23:14] gen 1 scale 0.6: step 12/12 done
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:468: FutureWarning: Using the future as the TrainingClient is deprecated; call .result() on it, or await it, to get the TrainingClient first
+  client.save_state(name="%s-%s" % (SEED_PREFIX, tag)), 1200)
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:470: FutureWarning: Using the future as the TrainingClient is deprecated; call .result() on it, or await it, to get the TrainingClient first
+  client.save_weights_for_sampler(
+[03:23:46] gen 1 scale 0.6: trained, state saved (tinker://b5cc172e-8361-5e99-9aee-e945eab283c1:train:0/weights/inkling-p25-g1s0.6)
+[03:54:07] gate eval g1s0.6: 25/64 correct
+{"generation": 1, "accept": false, "reasons": ["no strict gain: correct -2, completions +0", "guard: split frac dropped 2 (4 -> 2)", "repetition jump: 14 > cap 11 (incumbent 10)"], "incumbent": {"correct": 27, "completed": 64, "repetition": 10, "per_split": {"int": 19, "frac": 4, "other": 4}}, "candidate": {"correct": 25, "completed": 64, "repetition": 14, "per_split": {"int": 19, "frac": 2, "other": 4}}, "scale": 0.6, "tag": "g1s0.6"}
+{"generation": 1, "outcome": "all_rejected", "consecutive_rejections": 1}
+[04:36:05] gen 2 batch: {'groups_in': 64, 'groups_frontier': 19, 'samples_in': 512, 'samples_used': 152, 'skipped_bad': 0, 'datums': 152}
+[04:36:50] gen 2 scale 1.0: step 1/10 done
+[04:37:16] gen 2 scale 1.0: step 2/10 done
+[04:37:46] gen 2 scale 1.0: step 3/10 done
+[04:38:36] gen 2 scale 1.0: step 4/10 done
+[04:39:02] gen 2 scale 1.0: step 5/10 done
+[04:39:30] gen 2 scale 1.0: step 6/10 done
+[04:40:30] gen 2 scale 1.0: step 7/10 done
+[04:40:52] gen 2 scale 1.0: step 8/10 done
+[04:41:39] gen 2 scale 1.0: step 9/10 done
+[04:42:14] gen 2 scale 1.0: step 10/10 done
+[04:42:37] gen 2 scale 1.0: trained, state saved (tinker://b5cc172e-8361-5e99-9aee-e945eab283c1:train:1/weights/inkling-p25-g2s1.0)
+[04:50:21] run dir /home/hatch/workspace/inkling-pilot/runs/phase25, seed prefix inkling-p25, config {'lora_rank': 32, 'base_lr': 4e-05, 'candidate_scales': [1.0, 0.6], 'group_size': 8, 'groups_per_batch': 64, 'max_steps_per_generation': 20, 'minibatch_datums': 16, 'max_generations': 4, 'patience': 2, 'max_tokens': 4096, 'train_temperature': 1.0, 'gate_temperature': 0.0, 'rep_penalty': 0.5}
+[04:50:21] resuming after generation 1 (incumbent base)
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:324: FutureWarning: Using the future as the SamplingClient is deprecated; call .result() on it, or await it, to get the SamplingClient first
+  fut = sampler.sample(prompt=prompt, num_samples=num_samples,
+[05:21:11] gate eval g2s1.0: 25/64 correct
+{"generation": 2, "accept": false, "reasons": ["no strict gain: correct -2, completions +0", "guard: split frac dropped 2 (4 -> 2)", "guard: split other dropped 1 (4 -> 3)"], "incumbent": {"correct": 27, "completed": 64, "repetition": 10, "per_split": {"int": 19, "frac": 4, "other": 4}}, "candidate": {"correct": 25, "completed": 64, "repetition": 11, "per_split": {"int": 20, "frac": 2, "other": 3}}, "scale": 1.0, "tag": "g2s1.0"}
+[05:21:13] gen 2 batch: loaded persisted batch ({'groups_in': 64, 'groups_frontier': 19, 'samples_in': 512, 'samples_used': 152, 'skipped_bad': 0, 'datums': 152})
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:459: FutureWarning: Using the future as the TrainingClient is deprecated; call .result() on it, or await it, to get the TrainingClient first
+  client.forward_backward(chunk,
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:462: FutureWarning: Using the future as the TrainingClient is deprecated; call .result() on it, or await it, to get the TrainingClient first
+  result_with_timeout(client.optim_step(adam), 1200)
+[05:21:56] gen 2 scale 0.6: step 1/10 done
+[05:22:19] gen 2 scale 0.6: step 2/10 done
+[05:23:00] gen 2 scale 0.6: step 3/10 done
+[05:23:41] gen 2 scale 0.6: step 4/10 done
+[05:24:03] gen 2 scale 0.6: step 5/10 done
+[05:24:29] gen 2 scale 0.6: step 6/10 done
+[05:24:53] gen 2 scale 0.6: step 7/10 done
+[05:25:16] gen 2 scale 0.6: step 8/10 done
+[05:25:40] gen 2 scale 0.6: step 9/10 done
+[05:26:00] gen 2 scale 0.6: step 10/10 done
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:468: FutureWarning: Using the future as the TrainingClient is deprecated; call .result() on it, or await it, to get the TrainingClient first
+  client.save_state(name="%s-%s" % (SEED_PREFIX, tag)), 1200)
+/home/hatch/workspace/inkling-pilot/harness/train_loop.py:470: FutureWarning: Using the future as the TrainingClient is deprecated; call .result() on it, or await it, to get the TrainingClient first
+  client.save_weights_for_sampler(
+[05:26:26] gen 2 scale 0.6: trained, state saved (tinker://ab617372-e6c5-546c-836d-0bff4e218fc9:train:0/weights/inkling-p25-g2s0.6)
+[05:53:52] gate eval g2s0.6: 26/64 correct
+{"generation": 2, "accept": false, "reasons": ["no strict gain: correct -1, completions +0", "guard: split frac dropped 2 (4 -> 2)"], "incumbent": {"correct": 27, "completed": 64, "repetition": 10, "per_split": {"int": 19, "frac": 4, "other": 4}}, "candidate": {"correct": 26, "completed": 64, "repetition": 9, "per_split": {"int": 20, "frac": 2, "other": 4}}, "scale": 0.6, "tag": "g2s0.6"}
+{"generation": 2, "outcome": "all_rejected", "consecutive_rejections": 2}
+[05:53:52] RUN OUTCOME: {'outcome': 'stopped_patience', 'final_tag': 'base'}

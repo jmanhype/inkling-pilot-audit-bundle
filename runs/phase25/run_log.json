@@ -1,0 +1,134 @@
+[
+ {
+  "generation": 1,
+  "accept": false,
+  "reasons": [
+   "no strict gain: correct -2, completions +0",
+   "guard: split frac dropped 2 (4 -> 2)"
+  ],
+  "incumbent": {
+   "correct": 27,
+   "completed": 64,
+   "repetition": 10,
+   "per_split": {
+    "int": 19,
+    "frac": 4,
+    "other": 4
+   }
+  },
+  "candidate": {
+   "correct": 25,
+   "completed": 64,
+   "repetition": 11,
+   "per_split": {
+    "int": 19,
+    "frac": 2,
+    "other": 4
+   }
+  },
+  "scale": 1.0,
+  "tag": "g1s1.0"
+ },
+ {
+  "generation": 1,
+  "accept": false,
+  "reasons": [
+   "no strict gain: correct -2, completions +0",
+   "guard: split frac dropped 2 (4 -> 2)",
+   "repetition jump: 14 > cap 11 (incumbent 10)"
+  ],
+  "incumbent": {
+   "correct": 27,
+   "completed": 64,
+   "repetition": 10,
+   "per_split": {
+    "int": 19,
+    "frac": 4,
+    "other": 4
+   }
+  },
+  "candidate": {
+   "correct": 25,
+   "completed": 64,
+   "repetition": 14,
+   "per_split": {
+    "int": 19,
+    "frac": 2,
+    "other": 4
+   }
+  },
+  "scale": 0.6,
+  "tag": "g1s0.6"
+ },
+ {
+  "generation": 1,
+  "outcome": "all_rejected",
+  "consecutive_rejections": 1
+ },
+ {
+  "generation": 2,
+  "accept": false,
+  "reasons": [
+   "no strict gain: correct -2, completions +0",
+   "guard: split frac dropped 2 (4 -> 2)",
+   "guard: split other dropped 1 (4 -> 3)"
+  ],
+  "incumbent": {
+   "correct": 27,
+   "completed": 64,
+   "repetition": 10,
+   "per_split": {
+    "int": 19,
+    "frac": 4,
+    "other": 4
+   }
+  },
+  "candidate": {
+   "correct": 25,
+   "completed": 64,
+   "repetition": 11,
+   "per_split": {
+    "int": 20,
+    "frac": 2,
+    "other": 3
+   }
+  },
+  "scale": 1.0,
+  "tag": "g2s1.0"
+ },
+ {
+  "generation": 2,
+  "accept": false,
+  "reasons": [
+   "no strict gain: correct -1, completions +0",
+   "guard: split frac dropped 2 (4 -> 2)"
+  ],
+  "incumbent": {
+   "correct": 27,
+   "completed": 64,
+   "repetition": 10,
+   "per_split": {
+    "int": 19,
+    "frac": 4,
+    "other": 4
+   }
+  },
+  "candidate": {
+   "correct": 26,
+   "completed": 64,
+   "repetition": 9,
+   "per_split": {
+    "int": 20,
+    "frac": 2,
+    "other": 4
+   }
+  },
+  "scale": 0.6,
+  "tag": "g2s0.6"
+ },
+ {
+  "generation": 2,
+  "outcome": "all_rejected",
+  "consecutive_rejections": 2
+ }
+]

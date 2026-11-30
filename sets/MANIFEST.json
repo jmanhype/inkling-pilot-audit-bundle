@@ -1,0 +1,42 @@
+{
+ "seed": "inkling-pilot-freeze-2026-11-28",
+ "source_dataset": "agentica-org/DeepScaleR-Preview-Dataset (train)",
+ "source_parquet_sha256": "d369193579a6474d905fd115cd24fee671b58eab6dbd41fad9540863cb27c67d",
+ "source_rows": 40315,
+ "unique_problems_after_dedupe": 39216,
+ "conflicted_gold_problems_dropped": 171,
+ "split_rule": "answer form: int | frac | other (dataset has no category field; deterministic from the gold answer)",
+ "sets": {
+  "eval": {
+   "file": "eval128.jsonl",
+   "n": 128,
+   "splits": {
+    "int": 75,
+    "frac": 33,
+    "other": 20
+   },
+   "sha256": "863818146f604a4b01b8a0e0d145698834558c9fc47f9ab8e684ab706bcca150"
+  },
+  "gate": {
+   "file": "gate64.jsonl",
+   "n": 64,
+   "splits": {
+    "int": 40,
+    "frac": 15,
+    "other": 9
+   },
+   "sha256": "519d5af4c28700ec6001d3a1b85eaa6b46dfe779fc3658303ce02a37e15cabf0"
+  },
+  "train_pool": {
+   "file": "train_pool.jsonl",
+   "n": 39024,
+   "splits": {
+    "int": 22379,
+    "other": 7587,
+    "frac": 9058
+   },
+   "sha256": "b8ccc062b23f517b4223584bdff43dcbd1dd41600828b13518b309636913dee4"
+  }
+ },
+ "grader_sha256": "c8ea522f9c030d96746f1902e9af1c01bc9a7217cd715f426b50405f681bd410"
+}

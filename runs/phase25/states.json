@@ -1,0 +1,30 @@
+{
+ "g1s1.0": {
+  "state_path": "tinker://73175c66-81f4-519c-b9c3-6ee619169fcc:train:0/weights/inkling-p25-g1s1.0",
+  "sampler_path": "tinker://73175c66-81f4-519c-b9c3-6ee619169fcc:train:0/sampler_weights/inkling-p25-g1s1.0",
+  "scale": 1.0,
+  "generation": 1,
+  "steps": 12
+ },
+ "g1s0.6": {
+  "state_path": "tinker://b5cc172e-8361-5e99-9aee-e945eab283c1:train:0/weights/inkling-p25-g1s0.6",
+  "sampler_path": "tinker://b5cc172e-8361-5e99-9aee-e945eab283c1:train:0/sampler_weights/inkling-p25-g1s0.6",
+  "scale": 0.6,
+  "generation": 1,
+  "steps": 12
+ },
+ "g2s1.0": {
+  "state_path": "tinker://b5cc172e-8361-5e99-9aee-e945eab283c1:train:1/weights/inkling-p25-g2s1.0",
+  "sampler_path": "tinker://b5cc172e-8361-5e99-9aee-e945eab283c1:train:1/sampler_weights/inkling-p25-g2s1.0",
+  "scale": 1.0,
+  "generation": 2,
+  "steps": 10
+ },
+ "g2s0.6": {
+  "state_path": "tinker://ab617372-e6c5-546c-836d-0bff4e218fc9:train:0/weights/inkling-p25-g2s0.6",
+  "sampler_path": "tinker://ab617372-e6c5-546c-836d-0bff4e218fc9:train:0/sampler_weights/inkling-p25-g2s0.6",
+  "scale": 0.6,
+  "generation": 2,
+  "steps": 10
+ }
+}
